@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="674" height="156" viewBox="0 0 674 156" fill="none">
+  <defs>
+    <linearGradient id="labsBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A84FF"/>
+      <stop offset="100%" stop-color="#2495FF"/>
+    </linearGradient>
+    <linearGradient id="instGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B6B3A"/>
+      <stop offset="55%" stop-color="#15834A"/>
+      <stop offset="100%" stop-color="#8ACF9F"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(32,24)">
+  <g>
+    <text x="0" y="88" font-family="Inter, Arial, sans-serif" font-size="120" font-weight="700" letter-spacing="-2" fill="url(#instGreen)">SDAI</text>
+    <rect x="355" y="28" width="2" height="62" rx="1" fill="#B7DCC5"/>
+    <text x="382" y="70" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="500" fill="#0B6B3A">Institute</text>
+  </g></g>
+</svg>
