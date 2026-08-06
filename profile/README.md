@@ -5,7 +5,7 @@
 <h1 align="center">SDAI</h1>
 
 <p align="center">
-  Open tools and applied software for process modeling, techno-economic analysis, and life cycle assessment.
+  Open tools for process modeling, techno-economic analysis, and life cycle assessment.
 </p>
 
 <p align="center">
@@ -22,77 +22,61 @@
 
 ## What We Build
 
-We build software that connects process models to their environmental and economic results, so assumptions, inventories, and scenarios stay inspectable end to end.
+Software that connects a process model to its cost and environmental results, with the assumptions left open to inspection.
 
-- Life cycle assessment tooling following the ISO 14040 and 14044 standards
-- Techno-economic analysis for production routes and process alternatives
-- Process and bioprocess simulation linked to inventory and cost results
-- Model Context Protocol servers that expose LCA and process tools to AI agents
-- Scenario and route comparison workflows with explicit, reviewable assumptions
+- LCA tooling to ISO 14040 / 14044
+- Techno-economic analysis for production routes
+- Process and bioprocess simulation linked to inventory and cost
+- MCP servers that put LCA and process tools in reach of AI agents
+- Scenario and route comparison with assumptions stated up front
 
 ## Ecosystem
 
-### SDAI Institute
+**SDAI Institute** — the open scientific layer. Transparent methods, open tools, and shared research infrastructure.
 
-The open scientific layer. The Institute develops transparent methods, open tools, and shared research infrastructure so sustainability work can be inspected, reused, and improved by the community.
-
-### SDAI Labs
-
-The applied delivery layer. Labs turns these methods into usable software and engineering workflows for teams that need decision-ready results. See [sdai-labs.com](https://sdai-labs.com).
+**SDAI Labs** — the applied layer. The same methods as working software and engineering workflows. [sdai-labs.com](https://sdai-labs.com)
 
 ## Featured Projects
 
-Available and openly developed:
+Available:
 
 | Project | Focus | Language |
 | --- | --- | --- |
-| [openlca-ipc](https://github.com/SDAI-institute/openlca-ipc) | Python library for openLCA via the IPC protocol, for calculating LCA to ISO 14040/14044 | Python |
-| [openlca-mcp](https://github.com/SDAI-institute/openlca-mcp) | Model Context Protocol server exposing openLCA to AI agents, built on `openlca-ipc` | Python |
+| [openlca-ipc](https://github.com/SDAI-institute/openlca-ipc) | openLCA from Python over IPC, to ISO 14040 / 14044 | Python |
+| [openlca-mcp](https://github.com/SDAI-institute/openlca-mcp) | MCP server exposing openLCA to AI agents | Python |
 
-Open research and prototypes:
+Research and prototypes:
 
 | Project | Focus | Language |
 | --- | --- | --- |
-| [openlca-copilot](https://github.com/SDAI-institute/openlca-copilot) | Natural-language interface that translates conversation into openLCA actions (PyQt6, CrewAI, olca-ipc) | Python |
-| [green_hydrogen](https://github.com/SDAI-institute/green_hydrogen) | Techno-economic analysis for green hydrogen production | Python |
-| [LCA-Skills](https://github.com/SDAI-institute/LCA-Skills) | AI skills for life cycle assessment under ISO 14040/14044 | — |
-| [AI-agents-for-ESG](https://github.com/SDAI-institute/AI-agents-for-ESG) | Agent workflows for calculating and reducing carbon footprints | Python |
+| [openlca-copilot](https://github.com/SDAI-institute/openlca-copilot) | Natural-language interface to openLCA | Python |
+| [green_hydrogen](https://github.com/SDAI-institute/green_hydrogen) | Techno-economic analysis for green hydrogen | Python |
+| [LCA-Skills](https://github.com/SDAI-institute/LCA-Skills) | AI skills for LCA under ISO 14040 / 14044 | — |
+| [AI-agents-for-ESG](https://github.com/SDAI-institute/AI-agents-for-ESG) | Agent workflows for carbon footprinting | Python |
 
 ## In Development
 
-Not yet public. Repositories will be linked here as they open.
+Private for now. Linked here as they open.
 
 | Project | Focus |
 | --- | --- |
-| LCAgo | LCA workspace for product footprints and scenario analysis |
-| BioFlow Studio | Bioprocess simulation, techno-economic analysis, and route comparison |
-| Brightway MCP | Model Context Protocol server for the Brightway 2.5 framework |
-| BioSTEAM MCP | Model Context Protocol server for BioSTEAM process models |
+| LCAgo | Product footprints and scenario analysis |
+| BioFlow Studio | Bioprocess simulation, TEA, and route comparison |
+| Brightway MCP | MCP server for Brightway 2.5 |
+| BioSTEAM MCP | MCP server for BioSTEAM |
 
-## Methods And Practice Areas
+## Areas
 
-- Life cycle assessment (ISO 14040 / 14044)
-- Techno-economic analysis
-- Process and bioprocess systems modeling
-- Inventory construction and data quality
-- Scenario definition and route comparison
-- Carbon accounting with value-chain context
-- Circular and eco-design strategies
-- AI-assisted environmental modeling
+Life cycle assessment · Techno-economic analysis · Process systems modeling · Inventory and data quality · Scenario and route comparison · Carbon accounting · Circular and eco-design · AI-assisted environmental modeling
 
 ## Contribute
 
-SDAI is built for researchers, developers, sustainability practitioners, students, and organizations that want transparent and useful tools.
+Built for researchers, developers, practitioners, and students who want tools they can check.
 
-You can contribute by:
+Bug reports, method questions, and documentation gaps are all useful — so are examples, reproducible case studies, and integrations.
 
-- Opening issues for bugs, method questions, or documentation gaps
-- Proposing improvements to models, workflows, and assumptions
-- Contributing examples, tutorials, and reproducible case studies
-- Building integrations with sustainability, data, and AI systems
-
-New here? Start with [openlca-ipc](https://github.com/SDAI-institute/openlca-ipc) or [openlca-mcp](https://github.com/SDAI-institute/openlca-mcp) and read the repository documentation.
+New here? Start with [openlca-ipc](https://github.com/SDAI-institute/openlca-ipc) or [openlca-mcp](https://github.com/SDAI-institute/openlca-mcp).
 
 ## Mission
 
-SDAI exists to connect rigorous environmental and process engineering methods to practical decisions, through open research, reproducible workflows, and software that shows its assumptions.
+Connect rigorous environmental and process engineering to real decisions, with open methods and assumptions anyone can audit.
